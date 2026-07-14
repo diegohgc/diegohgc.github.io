@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.diegohgc.billarholandes",
+      "sha256_cert_fingerprints": [
+        "C0:D2:18:C4:44:DC:DF:1A:1D:7B:12:A8:F9:D4:59:BD:D4:6F:46:DF:EF:82:63:89:00:D3:F0:CF:18:BB:E3:12",
+        "01:0F:D8:91:4D:F2:F6:2E:B3:25:BD:99:1C:EB:00:DD:A9:6F:65:AE:86:A2:D1:AC:3C:3B:C9:F6:B5:56:F4:4C"
+      ]
+    }
+  }
+]
